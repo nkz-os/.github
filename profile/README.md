@@ -54,3 +54,5 @@ All technical documentation, K8s deployment guides, and API specifications are a
 **👉 [Read the Official Documentation at nkz-os.org](https://nkz-os.org)**
 
 📫 **Contact the maintainers:** [nkz@nkz-os.org](mailto:nkz@nkz-os.org)
+
+Desarrollado y mantenido por ROBOTIKA (https://robotika.cloud)
